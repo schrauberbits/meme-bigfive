@@ -1,0 +1,276 @@
+{
+ "id": "bigfive",
+ "repo": "meme-bigfive",
+ "logo": "B5",
+ "ui": {
+  "de": {
+   "marke": "Meme-Test · Big Five",
+   "title": "Big-Five-Persönlichkeitstest mit Memes – welcher Typ bist du?",
+   "desc": "Ordne 20 bekannte Memes danach, wie gut sie dich beschreiben. Daraus entsteht dein Big-Five-Profil auf 5 Dimensionen und einer von 10 Typen. Kostenlos, ohne Anmeldung, etwa 4 Minuten.",
+   "eyebrow": "Persönlichkeitstest nach dem Big-Five-Modell",
+   "h1": "Welches Meme beschreibt dich am besten?",
+   "sub": "Ordne in 10 Runden je 4 Memes – Platz 1 passt am besten zu dir. Daraus entsteht dein Profil auf den fünf großen Persönlichkeitsdimensionen.",
+   "how3": "Daraus ergeben sich deine Werte auf den 5 Big-Five-Dimensionen und dein Typ: die Seite, die bei dir am stärksten ausgeprägt ist.",
+   "typenT": "Die 10 Big-Five-Typen",
+   "dein": "Dein Big-Five-Typ",
+   "achsenT": "Dein Profil auf den 5 Dimensionen",
+   "storyKopf": "MEIN BIG-FIVE-TYP",
+   "seitenKopf": "Big-Five-Typ",
+   "ogUnter": "20 Memes · 5 Dimensionen · 10 Typen",
+   "modell": "Angelehnt an das Big-Five-Modell der Persönlichkeitspsychologie (Offenheit, Gewissenhaftigkeit, Extraversion, Verträglichkeit, emotionale Empfindsamkeit)."
+  },
+  "en": {
+   "marke": "Meme test · Big Five",
+   "title": "Big Five personality test with memes – which type are you?",
+   "desc": "Rank 20 well-known memes by how well they describe you. You get a Big Five profile on 5 dimensions and one of 10 types. Free, no sign-up, about 4 minutes.",
+   "eyebrow": "Personality test based on the Big Five model",
+   "h1": "Which meme describes you best?",
+   "sub": "Rank 4 memes in each of 10 rounds – spot 1 fits you best. The result is your profile on the five big personality dimensions.",
+   "how3": "This gives your scores on the 5 Big Five dimensions and your type: the side that is most pronounced in you.",
+   "typenT": "The 10 Big Five types",
+   "dein": "Your Big Five type",
+   "achsenT": "Your profile on the 5 dimensions",
+   "storyKopf": "MY BIG FIVE TYPE",
+   "seitenKopf": "Big Five type",
+   "ogUnter": "20 memes · 5 dimensions · 10 types",
+   "modell": "Based on the Big Five model of personality psychology (openness, conscientiousness, extraversion, agreeableness, emotional sensitivity)."
+  }
+ },
+ "achsen": [
+  {
+   "id": "O",
+   "de": "Offenheit",
+   "en": "Openness",
+   "de_lo": "bodenständig",
+   "de_hi": "offen",
+   "en_lo": "down-to-earth",
+   "en_hi": "open"
+  },
+  {
+   "id": "C",
+   "de": "Gewissenhaftigkeit",
+   "en": "Conscientiousness",
+   "de_lo": "spontan",
+   "de_hi": "gewissenhaft",
+   "en_lo": "spontaneous",
+   "en_hi": "conscientious"
+  },
+  {
+   "id": "E",
+   "de": "Extraversion",
+   "en": "Extraversion",
+   "de_lo": "zurückhaltend",
+   "de_hi": "gesellig",
+   "en_lo": "reserved",
+   "en_hi": "outgoing"
+  },
+  {
+   "id": "A",
+   "de": "Verträglichkeit",
+   "en": "Agreeableness",
+   "de_lo": "direkt",
+   "de_hi": "verträglich",
+   "en_lo": "direct",
+   "en_hi": "agreeable"
+  },
+  {
+   "id": "N",
+   "de": "Emotionale Empfindsamkeit",
+   "en": "Emotional sensitivity",
+   "de_lo": "gelassen",
+   "de_hi": "empfindsam",
+   "en_lo": "calm",
+   "en_hi": "sensitive"
+  }
+ ],
+ "typen": [
+  {
+   "id": "O+",
+   "slug_de": "querdenker",
+   "slug_en": "free-thinker",
+   "meme": "ancient-aliens",
+   "de": {
+    "name": "Der Querdenker",
+    "text": "Neue Ideen ziehen dich magisch an. Du stellst Gewohntes infrage, liebst Gedankenspiele und findest Verbindungen, die andere übersehen.",
+    "plus": "Fantasie, Neugier, originelle Lösungen",
+    "achtung": "Nicht jede Theorie braucht eine Bühne"
+   },
+   "en": {
+    "name": "The Free Thinker",
+    "text": "New ideas pull you in. You question the usual, love thought experiments and spot connections others miss.",
+    "plus": "Imagination, curiosity, original solutions",
+    "achtung": "Not every theory needs a stage"
+   }
+  },
+  {
+   "id": "O-",
+   "slug_de": "bodenstaendiger",
+   "slug_en": "down-to-earth",
+   "meme": "drake",
+   "de": {
+    "name": "Der Bodenständige",
+    "text": "Du weißt, was du magst, und bleibst dabei. Bewährtes ist dir lieber als jeder Trend – das macht dich verlässlich und klar.",
+    "plus": "Klare Vorlieben, Realitätssinn, Beständigkeit",
+    "achtung": "Neues verdient manchmal eine zweite Chance"
+   },
+   "en": {
+    "name": "The Down-to-Earth One",
+    "text": "You know what you like and stick with it. Proven things beat any trend – that makes you reliable and clear.",
+    "plus": "Clear preferences, realism, consistency",
+    "achtung": "New things sometimes deserve a second chance"
+   }
+  },
+  {
+   "id": "C+",
+   "slug_de": "planer",
+   "slug_en": "planner",
+   "meme": "tuxedo-pooh",
+   "de": {
+    "name": "Der Planer",
+    "text": "Du machst Dinge gern richtig statt schnell. Ordnung, Sorgfalt und ein Plan geben dir Sicherheit – und anderen die Gewissheit, dass es klappt.",
+    "plus": "Sorgfalt, Zuverlässigkeit, Weitblick",
+    "achtung": "Nicht alles muss im Frack erscheinen"
+   },
+   "en": {
+    "name": "The Planner",
+    "text": "You prefer doing things right over doing them fast. Order, care and a plan give you security – and others the certainty it will work.",
+    "plus": "Diligence, reliability, foresight",
+    "achtung": "Not everything has to wear a tuxedo"
+   }
+  },
+  {
+   "id": "C-",
+   "slug_de": "spontaner",
+   "slug_en": "spontaneous",
+   "meme": "distracted-boyfriend",
+   "de": {
+    "name": "Der Spontane",
+    "text": "Du lebst im Moment und lässt dich gern vom Nächsten ablenken. Pläne sind für dich Vorschläge – dafür bist du flexibel und für jeden Spaß zu haben.",
+    "plus": "Flexibilität, Lockerheit, Abenteuerlust",
+    "achtung": "Manche Folgen sind absehbar"
+   },
+   "en": {
+    "name": "The Spontaneous One",
+    "text": "You live in the moment and happily get distracted by the next thing. Plans are suggestions – in return you are flexible and up for anything.",
+    "plus": "Flexibility, ease, sense of adventure",
+    "achtung": "Some consequences are predictable"
+   }
+  },
+  {
+   "id": "E+",
+   "slug_de": "geselliger",
+   "slug_en": "outgoing",
+   "meme": "leonardo-cheers",
+   "de": {
+    "name": "Der Gesellige",
+    "text": "Du tankst Energie unter Menschen. Du hebst gern das Glas, steckst andere mit Begeisterung an und bist schnell mittendrin.",
+    "plus": "Begeisterung, Kontaktfreude, Energie",
+    "achtung": "Auch Ruhe ist eine Party"
+   },
+   "en": {
+    "name": "The Outgoing One",
+    "text": "You recharge among people. You like raising a glass, spreading enthusiasm and being right in the middle of things.",
+    "plus": "Enthusiasm, sociability, energy",
+    "achtung": "Quiet time is a party too"
+   }
+  },
+  {
+   "id": "E-",
+   "slug_de": "stiller-beobachter",
+   "slug_en": "quiet-observer",
+   "meme": "kermit-tea",
+   "de": {
+    "name": "Der stille Beobachter",
+    "text": "Du hältst dich lieber im Hintergrund, beobachtest genau und sagst erst etwas, wenn es sich lohnt. Wenige gute Kontakte sind dir mehr wert als viele lose.",
+    "plus": "Aufmerksamkeit, Ruhe, treffende Bemerkungen",
+    "achtung": "Deine Meinung darf ruhig öfter laut werden"
+   },
+   "en": {
+    "name": "The Quiet Observer",
+    "text": "You prefer the background, watch closely and only speak when it is worth it. A few good connections mean more to you than many loose ones.",
+    "plus": "Attentiveness, calm, sharp remarks",
+    "achtung": "Your opinion is allowed to be loud more often"
+   }
+  },
+  {
+   "id": "A+",
+   "slug_de": "harmoniestifter",
+   "slug_en": "peacemaker",
+   "meme": "oprah",
+   "de": {
+    "name": "Der Harmoniestifter",
+    "text": "Dir liegt viel daran, dass es allen gut geht. Du teilst gern, gibst nach, wo es hilft, und lächelst auch dann noch freundlich, wenn es schwer wird.",
+    "plus": "Großzügigkeit, Mitgefühl, Teamgeist",
+    "achtung": "Deine eigenen Wünsche zählen auch"
+   },
+   "en": {
+    "name": "The Peacemaker",
+    "text": "You care a lot that everyone is fine. You share, give in where it helps and keep smiling even when things get hard.",
+    "plus": "Generosity, empathy, team spirit",
+    "achtung": "Your own wishes count too"
+   }
+  },
+  {
+   "id": "A-",
+   "slug_de": "klartext-sprecher",
+   "slug_en": "straight-talker",
+   "meme": "batman-slapping-robin",
+   "de": {
+    "name": "Der Klartext-Sprecher",
+    "text": "Du sagst, was du denkst, auch wenn es unbequem ist. Höflichkeitsfloskeln sind nicht deins – dafür weiß bei dir jeder, woran er ist.",
+    "plus": "Ehrlichkeit, Durchsetzungskraft, kritischer Blick",
+    "achtung": "Nicht jeder Satz braucht eine Ohrfeige"
+   },
+   "en": {
+    "name": "The Straight Talker",
+    "text": "You say what you think, even when it is uncomfortable. Polite phrases are not your thing – but everyone knows where they stand with you.",
+    "plus": "Honesty, assertiveness, critical eye",
+    "achtung": "Not every sentence needs a slap"
+   }
+  },
+  {
+   "id": "N+",
+   "slug_de": "feinfuehliger",
+   "slug_en": "sensitive",
+   "meme": "woman-yelling-cat",
+   "de": {
+    "name": "Der Feinfühlige",
+    "text": "Du spürst Stimmungen sofort und nimmst Dinge zu Herzen. Das macht dich aufmerksam für Probleme, bevor andere sie bemerken – manchmal auch für solche, die nie kommen.",
+    "plus": "Gespür, Vorsicht, Tiefe",
+    "achtung": "Nicht jede Wolke bringt Regen"
+   },
+   "en": {
+    "name": "The Sensitive One",
+    "text": "You sense moods instantly and take things to heart. That makes you notice problems before others do – sometimes even ones that never come.",
+    "plus": "Intuition, caution, depth",
+    "achtung": "Not every cloud brings rain"
+   }
+  },
+  {
+   "id": "N-",
+   "slug_de": "gelassener",
+   "slug_en": "calm",
+   "meme": "roll-safe",
+   "de": {
+    "name": "Der Gelassene",
+    "text": "Dich bringt so schnell nichts aus der Ruhe. Wo andere in Panik geraten, tippst du dir an die Schläfe und findest einen entspannten Ausweg.",
+    "plus": "Ruhe, Belastbarkeit, Humor in Krisen",
+    "achtung": "Manchmal brennt es wirklich"
+   },
+   "en": {
+    "name": "The Calm One",
+    "text": "Hardly anything throws you off. Where others panic, you tap your temple and find a relaxed way out.",
+    "plus": "Calm, resilience, humor in a crisis",
+    "achtung": "Sometimes the room really is on fire"
+   }
+  }
+ ],
+ "faktor": {
+  "O": 1.012,
+  "C": 1.021,
+  "E": 1.097,
+  "A": 0.945,
+  "N": 0.944
+ },
+ "nurHaupt": false
+}
